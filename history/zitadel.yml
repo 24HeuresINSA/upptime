@@ -1,7 +1,7 @@
 url: https://zitadel.24heures.org/debug/healthz
 status: up
 code: 200
-responseTime: 624
-lastUpdated: 2026-12-06T03:40:33.902Z
+responseTime: 532
+lastUpdated: 2026-12-07T03:58:34.578Z
 startTime: 2024-08-03T21:56:49.437Z
 generator: Upptime <https://github.com/upptime/upptime>
