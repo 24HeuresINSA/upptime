@@ -83,10 +83,6 @@ sites:
     expectedStatusCodes:
       - 200
     maxRedirects: 0
-  
-  - name: OverSales backend
-    url: https://oversales.24heures.org/api
-    __dangerous__body_down_if_text_missing: 'Hello from OverSales backend'
 
 ####################
 # OverView Services
