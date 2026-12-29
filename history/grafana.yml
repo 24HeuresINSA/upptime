@@ -1,7 +1,7 @@
 url: https://gestion.24heures.org/grafana/healthz
 status: up
 code: 200
-responseTime: 387
-lastUpdated: 2026-12-28T02:38:03.377Z
+responseTime: 616
+lastUpdated: 2026-12-29T04:31:59.259Z
 startTime: 2024-04-01T12:07:53.135Z
 generator: Upptime <https://github.com/upptime/upptime>
